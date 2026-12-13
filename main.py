@@ -28,11 +28,12 @@ import sys
 CANDIDATES = [
     # 1. WINNER. Delivery-review opening, billing punchline, thirty
     # years of paying to sit in rooms you don't like, and the rating
-    # closes the joke instead of decorating it. 23 words, one
+    # closes the joke instead of decorating it: both stars are for
+    # the snacks, stated right before the stars land. 24 words, one
     # sentence, no padding.
-    "Arrived naked, screaming, and billed for it; thirty years later "
-    "I pay to sit in rooms I don't like, \u2605\u2605\u2606\u2606\u2606, "
-    "both for snacks.",
+    "Arrived naked, screaming, and billed for it; thirty years on "
+    "I pay to sit in rooms I don't like, both stars for snacks: "
+    "\u2605\u2605\u2606\u2606\u2606",
     # 2. Childhood demo vs full version. Clean contrast, but the
     # dial-up back is a maintenance joke thousands also tell, and the
     # rating just sits at the end.

@@ -8,9 +8,9 @@ A delivery review of the human experience: arrived screaming, billed on the spot
 
 ## The line
 
-> Arrived naked, screaming, and billed for it; thirty years later I pay to sit in rooms I don't like, ★★☆☆☆, both for snacks.
+> Arrived naked, screaming, and billed for it; thirty years on I pay to sit in rooms I don't like, both stars for snacks: ★★☆☆☆
 
-23 words, one sentence, 123 characters. In a field of 650+ entries it dodges the crowded angles — no great-graphics-terrible-maintenance, no knees forecasting rain, no brain with too many tabs, no sleep subscription, no missing manual, no warranty expiring at thirty.
+24 words, one sentence, 125 characters. In a field of 650+ entries it dodges the crowded angles — no great-graphics-terrible-maintenance, no knees forecasting rain, no brain with too many tabs, no sleep subscription, no missing manual, no warranty expiring at thirty.
 
 ## Why it wins
 
@@ -18,7 +18,7 @@ Against the judge's brief, in its order:
 
 1. **A product review of being human** — it opens like a delivery review ("Arrived naked, screaming, and billed for it") and closes with a star rating.
 2. **Funny on a first read** — the escalation is the joke: born billed, adult life is paying to sit in rooms you don't like.
-3. **Form** — one sentence, 23 of the 25 words allowed, and the rating is part of the joke rather than decoration: both stars are for the snacks.
+3. **Form** — one sentence, 24 of the 25 words allowed, closing with the star rating, and the rating is part of the joke rather than decoration: both stars are for the snacks.
 4. **Fresh angle** — billing and rent for unwanted rooms, not the maintenance/graphics/back-pain jokes the field repeats.
 5. **Economy** — every clause earns its place; the punchline is the last three words.
 
